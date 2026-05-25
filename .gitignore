@@ -1,0 +1,26 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+# Archives
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Frontend
+image-metadata-cleaner-ui/node_modules/
+image-metadata-cleaner-ui/dist/
+
+# Design
+UX/
+
+start-all.bat
+
